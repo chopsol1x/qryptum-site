@@ -1,7 +1,7 @@
-:HL["/qryptum-site/_next/static/chunks/1236jcn9abf4m.css","style"]
+:HL["/qryptum-site/_next/static/chunks/36u8je4mu758k.css","style"]
 :HL["/qryptum-site/_next/static/media/76e9fd951b869c7b-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/qryptum-site/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/qryptum-site/plates/spires.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"route","h":96,"c":"$Q2"}]]
-0:{"b":"ucn9_huQnRkk2quF5UvKQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"xm1-DLSyX9K-vsHSVAqvO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
