@@ -3,7 +3,7 @@
 elysium.mp4 (1920x1080, 24 fps, 13.6 s loop, no audio) + elysium-poster.jpg: Elysium's own footage, used on the
 owner's instruction: x.com/Enter_Elysium/status/2127823922737668528 frames 0-189 (before the coin logo end card), then
 x.com/Enter_Elysium/status/2121254856946307392 frames 59-195 (after the Elysium wordmark shot, before the nest card).
-Uncut otherwise, no grade, audio removed.
+No grade, audio removed. Every cut and the loop wrap are eased linear-light dissolves (Q17, films/qryptum/hero/build_elysium.py).
 
 # Landing hero (Q15)
 

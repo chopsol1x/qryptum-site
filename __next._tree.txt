@@ -2,4 +2,4 @@
 :HL["/_next/static/media/76e9fd951b869c7b-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"OZlLd4djRxwbguo_eAVF9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"OQN6IbRSTvBxQISq99330","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
