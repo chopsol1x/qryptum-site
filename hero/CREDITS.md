@@ -1,3 +1,11 @@
+# Landing hero (Q15)
+
+habitat.mp4 (1920x1080, 30 fps, 26 s loop, no audio) + habitat-poster.jpg: Qryptum's own FLUX.2 klein stills of the
+Elysium habitat world (ring, terraced valley, spire, dawn horizon; films/qryptum/art/prompts-habitat.json, picked
+seeds, detail pass), moved and graded by films/qryptum/hero/build_hero.py. No footage from the Elysium promo itself.
+
+hero.mp4 / poster.jpg below: the previous hero, kept for the record, no longer used.
+
 # Site plates (from the launch film v3 footage, graded there)
 
 hero.mp4 (1920x1080, 30 fps, 9.5 s, no audio): orbit at sunrise (Pexels 33497216, majestic spaceship orbiting earth at
