@@ -1,7 +1,7 @@
-:HL["/airlock-site/_next/static/chunks/0lydatktgluz7.css","style"]
-:HL["/airlock-site/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/airlock-site/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/airlock-site/_next/static/media/76e9fd951b869c7b-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/qryptum-site/_next/static/chunks/2v0g-q3p6oddu.css","style"]
+:HL["/qryptum-site/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/qryptum-site/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/qryptum-site/_next/static/media/76e9fd951b869c7b-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"route","h":96,"c":"$Q2"}]]
-0:{"b":"OITiAqJjXMVr3ogLN8x3k","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"9cWZncBpxyKERS3wdPWNC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
