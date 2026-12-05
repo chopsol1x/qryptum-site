@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/44uexw9i2i7q_.css","style"]
+:HL["/_next/static/chunks/1izaf_e_4sm2-.css","style"]
 :HL["/_next/static/media/76e9fd951b869c7b-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/plates/planet.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"docs","h":96,"c":"$Q2"}]]
-0:{"b":"Sdc497mxV_n-NoWpd5lVT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"GQufv9mThmcZPrbRKMSW4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
